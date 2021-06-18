@@ -12,14 +12,14 @@ Temporary Field และ Code ทั้งหมดที่ทำงานบ�
 ### ตัวอย่าง Code แบบง่าย
 * Temporary Field
 
-int sum (a, b) {
-    int total = a + b;
-    return total;
-}
+        int sum (a, b) {
+            int total = a + b;
+            return total;
+        }
 
 * Solution
 
-int sum (a, b) {
-    return a + b;
-}
+        int sum (a, b) {
+            return a + b;
+        }
 
